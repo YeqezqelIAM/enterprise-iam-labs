@@ -4,10 +4,23 @@ Executed using 3.12.16 Python in the creation environment.
 
 - 10 independent lab suites passed.
 - 50 unittest methods passed (including 45 fixture case comparisons via subtests) and 10 command-line output checks passed.
-- No PowerShell runtime available; native companion and optional Graph scripts were NOT executed. CI file provided but has not run on GitHub.
+- No PowerShell runtime was available locally during package creation. The native companion scripts were subsequently verified against all ten synthetic fixtures in GitHub Actions. The optional live Graph scripts remain unexecuted.
 - No vendor tenants, production accounts, network calls or identity changes were tested.
 
-## Recorded output
+## GitHub Actions verification
+
+- Workflow: Offline lab verification
+- Run ID: 52544840624
+- Commit: a72c39d00149ec5b54e918bdf44725cdda77e6e2
+- Result: Success (completed)
+- Python offline verification step: Success
+- PowerShell fixture comparison step: Success
+
+[View verified GitHub Actions run](https://github.com/YeqezqelIAM/enterprise-iam-labs/actions/runs/52544840624)
+
+The workflow tests synthetic inputs only; it does not establish successful configuration of any vendor tenant.
+
+## Recorded local Python output
 
     PASS 01-jml-automation: 5 tests + CLI
     PASS 02-conditional-access: 5 tests + CLI

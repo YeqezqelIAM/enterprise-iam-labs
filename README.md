@@ -2,7 +2,7 @@
 
 **Portfolio owner:** Yeqezqel Yisrael (YeqezqelIAM)
 
-Ten standalone, offline IAM control simulations and proposed vendor implementation guides. All inputs are synthetic. Python 3.10+ standard library; PowerShell 7 companion scripts supplied but not executed in the creation environment. No vendor deployment or access changes occurred.
+Ten standalone, offline IAM control simulations and proposed vendor implementation guides. All inputs are synthetic. Python 3.10+ standard library; PowerShell 7 companion scripts verified against the synthetic fixtures in GitHub Actions. No vendor deployment or access changes occurred.
 
 | Project | Objective |
 |---|---|
@@ -21,6 +21,6 @@ Ten standalone, offline IAM control simulations and proposed vendor implementati
 
     python3 tools/run_all.py
 
-Each lab includes architecture, sample and expected JSON, native PowerShell, Python, unit tests, actual live evidence worksheet, proposed implementation and security limitations. See [build verification](BUILD-VERIFICATION.md).
+Each lab includes architecture, sample and expected JSON, native PowerShell, Python, unit tests, worksheet for documenting future live lab evidence, proposed implementation and security limitations. See [build verification](BUILD-VERIFICATION.md). The GitHub Actions Python test suite and PowerShell fixture-comparison step both completed successfully.
 
 Lab only. Review licensing and platform documentation, use approval and least privilege, and never publish actual tenant identifiers or authentication details. Optional Graph reader scripts require a known authorized sandbox and delegated read scopes. The main scripts have no network or write authority.
