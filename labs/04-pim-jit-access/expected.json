@@ -1,0 +1,22 @@
+[
+  {
+    "id": "R1",
+    "decision": "approve-for-review"
+  },
+  {
+    "id": "R2",
+    "decision": "reject-duration"
+  },
+  {
+    "id": "R3",
+    "decision": "reject-no-approval"
+  },
+  {
+    "id": "R4",
+    "decision": "reject-no-mfa"
+  },
+  {
+    "id": "R5",
+    "decision": "reject-no-justification"
+  }
+]

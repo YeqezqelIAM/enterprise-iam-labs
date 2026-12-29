@@ -1,0 +1,26 @@
+[
+  {
+    "id": "P1",
+    "flags": []
+  },
+  {
+    "id": "P2",
+    "flags": [
+      "rotation-overdue"
+    ]
+  },
+  {
+    "id": "P3",
+    "flags": [
+      "missing-safe",
+      "unmanaged"
+    ]
+  },
+  {
+    "id": "P4",
+    "flags": [
+      "missing-owner",
+      "rotation-unknown"
+    ]
+  }
+]

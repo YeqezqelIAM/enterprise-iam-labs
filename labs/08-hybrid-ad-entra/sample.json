@@ -1,0 +1,37 @@
+[
+  {
+    "id": "H1",
+    "anchor": "a1",
+    "cloudAnchor": "a1",
+    "upn": "a",
+    "cloudUpn": "a"
+  },
+  {
+    "id": "H2",
+    "anchor": "a2",
+    "cloudAnchor": "other",
+    "upn": "b",
+    "cloudUpn": "z"
+  },
+  {
+    "id": "H3",
+    "anchor": "dup",
+    "cloudAnchor": "dup",
+    "upn": "c",
+    "cloudUpn": "c"
+  },
+  {
+    "id": "H4",
+    "anchor": "dup",
+    "cloudAnchor": "dup",
+    "upn": "d",
+    "cloudUpn": "d"
+  },
+  {
+    "id": "H5",
+    "anchor": "a5",
+    "cloudAnchor": null,
+    "upn": "e",
+    "cloudUpn": null
+  }
+]

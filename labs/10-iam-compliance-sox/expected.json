@@ -1,0 +1,26 @@
+[
+  {
+    "id": "C1",
+    "flags": []
+  },
+  {
+    "id": "C2",
+    "flags": [
+      "sod-conflict"
+    ]
+  },
+  {
+    "id": "C3",
+    "flags": [
+      "missing-approval",
+      "missing-review"
+    ]
+  },
+  {
+    "id": "C4",
+    "flags": [
+      "missing-review",
+      "sod-conflict"
+    ]
+  }
+]

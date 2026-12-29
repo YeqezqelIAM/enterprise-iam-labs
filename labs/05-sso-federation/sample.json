@@ -1,0 +1,29 @@
+[
+  {
+    "id": "A1",
+    "protocol": "oidc",
+    "issuer": "https://idp.example.invalid",
+    "audience": "demo-a",
+    "callback": "https://app.example.invalid/callback",
+    "assigned": true,
+    "signed": true
+  },
+  {
+    "id": "A2",
+    "protocol": "oidc",
+    "issuer": "https://idp.example.invalid",
+    "audience": "demo-b",
+    "callback": "http://app.example.invalid/callback",
+    "assigned": false,
+    "signed": true
+  },
+  {
+    "id": "A3",
+    "protocol": "saml",
+    "issuer": "https://idp.example.invalid",
+    "audience": "",
+    "callback": "https://app.example.invalid/acs",
+    "assigned": true,
+    "signed": false
+  }
+]

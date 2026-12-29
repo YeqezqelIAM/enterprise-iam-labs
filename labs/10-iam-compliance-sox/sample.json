@@ -1,0 +1,36 @@
+[
+  {
+    "id": "C1",
+    "roles": [
+      "invoice-create"
+    ],
+    "approval": "T1",
+    "reviewed": true
+  },
+  {
+    "id": "C2",
+    "roles": [
+      "invoice-create",
+      "invoice-approve"
+    ],
+    "approval": "T2",
+    "reviewed": true
+  },
+  {
+    "id": "C3",
+    "roles": [
+      "payment-release"
+    ],
+    "approval": "",
+    "reviewed": false
+  },
+  {
+    "id": "C4",
+    "roles": [
+      "vendor-maintain",
+      "payment-release"
+    ],
+    "approval": "T4",
+    "reviewed": false
+  }
+]

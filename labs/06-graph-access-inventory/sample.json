@@ -1,0 +1,39 @@
+[
+  {
+    "id": "U1",
+    "dept": "HR",
+    "enabled": true,
+    "licenses": [
+      "P2"
+    ]
+  },
+  {
+    "id": "U2",
+    "dept": "IT",
+    "enabled": true,
+    "licenses": []
+  },
+  {
+    "id": "U3",
+    "dept": "HR",
+    "enabled": false,
+    "licenses": [
+      "P2"
+    ]
+  },
+  {
+    "id": "U4",
+    "dept": "Other",
+    "enabled": true,
+    "licenses": []
+  },
+  {
+    "id": "U5",
+    "dept": "HR",
+    "enabled": true,
+    "licenses": [
+      "P2",
+      "Extra"
+    ]
+  }
+]

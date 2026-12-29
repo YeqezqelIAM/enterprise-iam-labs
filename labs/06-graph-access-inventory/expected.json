@@ -1,0 +1,30 @@
+[
+  {
+    "id": "U1",
+    "flags": []
+  },
+  {
+    "id": "U2",
+    "flags": [
+      "missing-license"
+    ]
+  },
+  {
+    "id": "U3",
+    "flags": [
+      "disabled-with-license"
+    ]
+  },
+  {
+    "id": "U4",
+    "flags": [
+      "unknown-department"
+    ]
+  },
+  {
+    "id": "U5",
+    "flags": [
+      "unexpected-license"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R1",
+    "eligible": true,
+    "approved": true,
+    "mfa": true,
+    "minutes": 60,
+    "reason": "LAB-1"
+  },
+  {
+    "id": "R2",
+    "eligible": true,
+    "approved": true,
+    "mfa": true,
+    "minutes": 240,
+    "reason": "test"
+  },
+  {
+    "id": "R3",
+    "eligible": true,
+    "approved": false,
+    "mfa": true,
+    "minutes": 30,
+    "reason": "test"
+  },
+  {
+    "id": "R4",
+    "eligible": true,
+    "approved": true,
+    "mfa": false,
+    "minutes": 30,
+    "reason": "test"
+  },
+  {
+    "id": "R5",
+    "eligible": true,
+    "approved": true,
+    "mfa": true,
+    "minutes": 30,
+    "reason": ""
+  }
+]

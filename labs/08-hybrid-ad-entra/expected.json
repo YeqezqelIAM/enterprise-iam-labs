@@ -1,0 +1,31 @@
+[
+  {
+    "id": "H1",
+    "flags": []
+  },
+  {
+    "id": "H2",
+    "flags": [
+      "anchor-mismatch",
+      "upn-mismatch"
+    ]
+  },
+  {
+    "id": "H3",
+    "flags": [
+      "duplicate-anchor"
+    ]
+  },
+  {
+    "id": "H4",
+    "flags": [
+      "duplicate-anchor"
+    ]
+  },
+  {
+    "id": "H5",
+    "flags": [
+      "missing-cloud"
+    ]
+  }
+]

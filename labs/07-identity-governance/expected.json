@@ -1,0 +1,22 @@
+[
+  {
+    "id": "G1",
+    "decision": "retain"
+  },
+  {
+    "id": "G2",
+    "decision": "propose-removal"
+  },
+  {
+    "id": "G3",
+    "decision": "escalate"
+  },
+  {
+    "id": "G4",
+    "decision": "escalate"
+  },
+  {
+    "id": "G5",
+    "decision": "pending"
+  }
+]

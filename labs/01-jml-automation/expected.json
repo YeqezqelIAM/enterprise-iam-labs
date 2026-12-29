@@ -1,0 +1,38 @@
+[
+  {
+    "id": "E1",
+    "decision": "plan",
+    "add": [
+      "HR"
+    ],
+    "remove": [],
+    "disable": false
+  },
+  {
+    "id": "E2",
+    "decision": "plan",
+    "add": [
+      "IT"
+    ],
+    "remove": [
+      "HR"
+    ],
+    "disable": false
+  },
+  {
+    "id": "E3",
+    "decision": "plan",
+    "add": [],
+    "remove": [
+      "Sales"
+    ],
+    "disable": true
+  },
+  {
+    "id": "E4",
+    "decision": "review",
+    "add": [],
+    "remove": [],
+    "disable": false
+  }
+]

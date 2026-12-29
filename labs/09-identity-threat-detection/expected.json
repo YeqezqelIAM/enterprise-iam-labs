@@ -1,0 +1,22 @@
+[
+  {
+    "id": "T1",
+    "severity": "low"
+  },
+  {
+    "id": "T2",
+    "severity": "medium"
+  },
+  {
+    "id": "T3",
+    "severity": "high"
+  },
+  {
+    "id": "T4",
+    "severity": "review"
+  },
+  {
+    "id": "T5",
+    "severity": "high"
+  }
+]

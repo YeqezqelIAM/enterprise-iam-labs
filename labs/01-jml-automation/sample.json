@@ -1,0 +1,30 @@
+[
+  {
+    "id": "E1",
+    "state": "joiner",
+    "dept": "HR",
+    "groups": []
+  },
+  {
+    "id": "E2",
+    "state": "mover",
+    "dept": "IT",
+    "groups": [
+      "HR"
+    ]
+  },
+  {
+    "id": "E3",
+    "state": "leaver",
+    "dept": "Sales",
+    "groups": [
+      "Sales"
+    ]
+  },
+  {
+    "id": "E4",
+    "state": "joiner",
+    "dept": "Unknown",
+    "groups": []
+  }
+]

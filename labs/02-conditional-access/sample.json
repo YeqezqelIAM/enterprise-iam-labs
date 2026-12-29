@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S1",
+    "risk": "low",
+    "mfa": true,
+    "compliant": true
+  },
+  {
+    "id": "S2",
+    "risk": "high",
+    "mfa": true,
+    "compliant": true
+  },
+  {
+    "id": "S3",
+    "risk": "low",
+    "mfa": false,
+    "compliant": true
+  },
+  {
+    "id": "S4",
+    "risk": "low",
+    "mfa": true,
+    "compliant": false
+  },
+  {
+    "id": "S5",
+    "risk": "unknown",
+    "mfa": true,
+    "compliant": true
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "S1",
+    "decision": "allow"
+  },
+  {
+    "id": "S2",
+    "decision": "block"
+  },
+  {
+    "id": "S3",
+    "decision": "require-mfa"
+  },
+  {
+    "id": "S4",
+    "decision": "require-compliant-device"
+  },
+  {
+    "id": "S5",
+    "decision": "review"
+  }
+]

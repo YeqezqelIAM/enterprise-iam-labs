@@ -1,0 +1,27 @@
+name: Offline lab verification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/run_all.py
+      - name: Compare PowerShell output with fixtures
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          foreach($lab in Get-ChildItem ./labs -Directory){
+            $actual=& (Join-Path $lab.FullName 'Invoke-Lab.ps1') | Out-String | ConvertFrom-Json
+            $expected=Get-Content -LiteralPath (Join-Path $lab.FullName 'expected.json') -Raw | ConvertFrom-Json
+            $a=ConvertTo-Json -InputObject @($actual) -Depth 10 -Compress
+            $e=ConvertTo-Json -InputObject @($expected) -Depth 10 -Compress
+            if($a -cne $e){throw "Fixture mismatch: $($lab.Name)"}
+            Write-Host "PASS $($lab.Name)"
+          }

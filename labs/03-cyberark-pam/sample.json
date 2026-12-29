@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P1",
+    "safe": "Lab",
+    "owner": "team",
+    "managed": true,
+    "days": 10
+  },
+  {
+    "id": "P2",
+    "safe": "Lab",
+    "owner": "team",
+    "managed": true,
+    "days": 80
+  },
+  {
+    "id": "P3",
+    "safe": "",
+    "owner": "team",
+    "managed": false,
+    "days": null
+  },
+  {
+    "id": "P4",
+    "safe": "Lab",
+    "owner": "",
+    "managed": true,
+    "days": null
+  }
+]
